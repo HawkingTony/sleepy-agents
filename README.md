@@ -55,3 +55,21 @@ print(f"Final answer is {result}")
 ```
 
 Of course, you can also build your custom tools or omit tools, for exmaple if you don't want to create a SERPAPI key.
+
+### 🚚 Agent Secrétaire - Compagnie de Déménagement Québec
+
+Un agent IA spécialisé est disponible pour automatiser les tâches administratives d'une compagnie de déménagement au Québec.
+
+#### Fonctionnalités:
+- 📅 Gestion automatisée des rendez-vous
+- 💰 Création de soumissions et estimations
+- 📦 Informations sur les services (déménagement, livraison, entreposage)
+- ℹ️ Réponses aux questions fréquentes en français
+- 🧮 Calcul automatique avec taxes québécoises (TPS + TVQ)
+
+#### Utilisation:
+```bash
+python run_moving_secretary.py
+```
+
+Pour plus de détails, voir [MOVING_SECRETARY_README.md](MOVING_SECRETARY_README.md)
