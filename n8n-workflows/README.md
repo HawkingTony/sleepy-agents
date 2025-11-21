@@ -443,6 +443,66 @@ Droits des clients:
 - Suppression (droit à l'oubli)
 - Portabilité
 
+## 📱 Support Mobile iOS
+
+### 🎉 Nouveau! Application iOS Disponible
+
+Le workflow est maintenant optimisé pour les applications mobiles iOS! Consultez nos guides spécialisés:
+
+#### 📚 Documentation iOS
+- **[Guide d'intégration iOS](guide-integration-ios.md)** - Guide complet pour intégrer l'API dans votre app iOS
+- **[Exemple d'application complète](ios-app-complete-example.swift)** - Code SwiftUI complet prêt à utiliser
+- **[Configuration des notifications push](notifications-push-ios-config.md)** - Guide détaillé pour Firebase Cloud Messaging
+
+#### ✨ Fonctionnalités Mobile iOS
+- ✅ **Application native SwiftUI** - Interface moderne et fluide
+- ✅ **Notifications push** - Via Firebase Cloud Messaging (FCM)
+- ✅ **Géolocalisation** - Pour calculs automatiques de distance
+- ✅ **Chat en temps réel** - Discussion avec l'agent IA
+- ✅ **Gestion des réservations** - Créer, modifier, suivre vos déménagements
+- ✅ **Historique complet** - Toutes vos demandes et estimations
+- ✅ **Mode hors ligne** - Fonctionnalités de base disponibles sans connexion
+- ✅ **Support bilingue** - Français et anglais
+- ✅ **Apple Pay ready** - Prêt pour intégration de paiements
+
+#### 📲 Types de notifications iOS
+1. **Confirmation d'estimation** - Envoyée immédiatement après une demande
+2. **Confirmation de réservation** - Après création d'une réservation
+3. **Rappel 24h** - Notification automatique avant le déménagement
+4. **Mise à jour de statut** - Changements importants
+5. **Messages de l'équipe** - Communication en temps réel
+
+#### 🚀 Démarrage Rapide iOS
+
+```bash
+# 1. Cloner le projet
+git clone [votre-repo]
+
+# 2. Installer les dépendances
+pod install
+# ou
+swift package resolve
+
+# 3. Configurer Firebase
+# - Télécharger GoogleService-Info.plist
+# - Ajouter à votre projet Xcode
+
+# 4. Configurer l'URL du webhook
+# Dans Constants.swift:
+static let webhookURL = "https://votre-n8n.com/webhook/demenagement-webhook"
+
+# 5. Build et Run
+open AppDemenagement.xcworkspace
+```
+
+#### 📊 Workflow Optimisé pour Mobile
+Le workflow a été amélioré pour supporter:
+- Extraction du `deviceToken` pour notifications push
+- Enregistrement des appareils iOS dans la base de données
+- Envoi automatique de notifications selon le type d'événement
+- Rappels programmés 24h avant les déménagements
+- Logging complet de toutes les notifications
+
 ## 📱 Intégrations Possibles
 
 ### Déjà Implémenté
@@ -451,6 +511,8 @@ Droits des clients:
 - ✅ PostgreSQL
 - ✅ SMTP Email
 - ✅ Twilio SMS
+- ✅ **Application iOS native (SwiftUI)**
+- ✅ **Firebase Cloud Messaging (Notifications Push iOS)**
 
 ### Extensions Futures
 - 🔄 WhatsApp Business API
@@ -461,6 +523,8 @@ Droits des clients:
 - 🔄 Zapier pour intégrations supplémentaires
 - 🔄 ChatGPT API comme alternative à Claude
 - 🔄 Reconnaissance vocale pour appels téléphoniques
+- 🔄 Apple Pay pour paiements iOS
+- 🔄 HealthKit pour suivi d'activité des déménageurs
 
 ## 🎨 Personnalisation
 
