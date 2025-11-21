@@ -48,6 +48,61 @@ Ce workflow N8N implémente un **Agent IA Administratif (Secrétaire virtuel)** 
 - Clients nécessitant un suivi
 - Envoi par email au gestionnaire
 
+## 📱 Intégration Mobile iOS
+
+L'agent secrétaire est maintenant disponible pour iOS! Un SDK Swift complet permet d'intégrer facilement l'agent dans vos applications mobiles.
+
+### 🚀 Démarrage Rapide iOS
+
+```swift
+// Installation simple
+let api = DemenagementAPI(config: DemenagementAPIConfig(
+    baseURL: "https://your-n8n.com/webhook/demenagement-webhook"
+))
+
+// Envoyer une demande
+let request = DemenagementRequest(
+    name: "Jean Tremblay",
+    email: "jean@example.com",
+    phone: "+15141234567",
+    message: "Je voudrais une estimation..."
+)
+
+let response = try await api.envoyerDemande(request)
+```
+
+### 📂 Documentation iOS
+
+Tous les fichiers pour l'intégration iOS se trouvent dans le dossier `ios-integration/`:
+
+- **[INSTALLATION-RAPIDE.md](ios-integration/INSTALLATION-RAPIDE.md)** - Démarrage en 5 minutes
+- **[README-iOS.md](ios-integration/README-iOS.md)** - Documentation complète avec exemples
+- **[DemenagementAPI.swift](ios-integration/DemenagementAPI.swift)** - SDK Swift complet
+- **[ExempleAppSwiftUI.swift](ios-integration/ExempleAppSwiftUI.swift)** - Application SwiftUI complète
+- **[Config-NotificationsPush.md](ios-integration/Config-NotificationsPush.md)** - Configuration notifications push
+- **[Package.swift](ios-integration/Package.swift)** - Swift Package Manager
+
+### ✨ Fonctionnalités iOS Incluses
+
+- ✅ Communication en temps réel avec l'agent IA
+- 📍 Géolocalisation automatique des adresses
+- 📸 Prise de photos pour inventaire
+- 📅 Intégration calendrier iOS
+- 🔔 Notifications push
+- 📞 Appel direct depuis l'app
+- 💳 Support Apple Pay
+- 🎙️ Dictée vocale
+- 🌐 Support bilingue (FR/EN)
+
+### 📲 Compatibilité
+
+- iOS 15.0+
+- iPadOS 15.0+
+- Swift 5.9+
+- SwiftUI & UIKit
+
+---
+
 ## 🏗️ Architecture du Workflow
 
 ```
